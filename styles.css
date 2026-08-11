@@ -1,0 +1,136 @@
+body {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    background-image: url("img/burbujas.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    padding: 0;
+}
+
+
+header {
+    text-align: center;
+    background-color: #f4f0f0;
+    color: white;
+    padding: 35px 20px;
+}
+
+header h1 {
+    font-size: 38px;
+    margin: 0;
+    background-color: rgb(157, 181, 201);
+}
+
+header h2 {
+    margin: 10px 0;
+    font-size: 24px;
+    background-color: rgb(157, 181, 201);
+}
+
+header p {
+    font-size: 17px;
+    margin-bottom: 0;
+}
+
+.contenedor-cards {
+    max-width: 1200px;
+    margin: 40px auto;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.card {
+    width: 330px;
+    background-color: white;
+    border: 2px solid #bbc6da;
+    border-radius: 6px;
+    box-shadow: 7px 7px 0px #bbd6ec;
+    text-align: center;
+    padding-bottom: 25px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 10px 10px 0px #a5bdd0;
+}
+
+.card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card h2 {
+    color: #2791b2;
+    font-size: 23px;
+    margin: 20px 15px 10px 15px;
+}
+
+.card p {
+    color: #444444;
+    font-size: 16px;
+    line-height: 1.5;
+    padding: 0 20px;
+    min-height: 72px;
+}
+
+.btn-ingresar {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 30px;
+    background-color: #3980b9;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.btn-ingresar:hover {
+    background-color: #23658b;
+    transform: scale(1.05);
+}
+
+@media (max-width: 800px) {
+
+    .contenedor-cards {
+        width: 90%;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    header h2 {
+        font-size: 21px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    body {
+        background-color: rgb(157, 181, 201);
+    }
+
+    .contenedor {
+        width: 85%;
+        padding: 20px;
+    }
+
+    input {
+        width: 90%;
+    }
+
+    button {
+        width: 90%;
+    }
+}
